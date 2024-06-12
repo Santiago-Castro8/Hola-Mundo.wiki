@@ -1,0 +1,12 @@
+En la semana 1 aplicando la Metodología Scrum, los roles de cada integrante fueron:
+
+ROLES
+|-------------------------------|
+|Santiago Castro -> Scrum Master|
+|Angelina Pizzolatto -> Desarrollador en JavaScript|
+|Sebastian Betancurth -> Desarrollador en Python |
+|Gianella Nahuel -> Desarrollador en Java|
+
+<p>Esta semana se trabajó durante el plazo de 1 día, pero en la clase de Java hubo un problema, el cual tardamos 4 días en solucionarlo.</p>
+<p>El error era la falta de un archivo .gitignore en la carpeta de Java.</p>
+<p>Este error nos evitó futuros problemas, tanto en las clases de Java, como en la de los demás lenguajes trabajados.</p>
