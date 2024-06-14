@@ -10,3 +10,9 @@ ROLES
 |Angelina Pizzolatto -> Desarrollador en Java|
 
 <p>Esta semana se trabajó durante el plazo de 1 día, todos los integrantes lograron cumplir con sus tareas en el plazo y de forma correcta</p>
+
+<h3>Temario semanal</h3>
+
+<p>Java -> Diseño de clases y Sobrecarga de Operadores</p>
+<p>Python -> forEach, Autoboxing, Unboxing y Modificadores de acceso</p>
+<p>JavaScript -> Funciones</p>
