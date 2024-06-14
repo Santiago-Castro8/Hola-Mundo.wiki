@@ -19,6 +19,9 @@ Tareas
 |Cerrar la mileston|
 |Cerrar proyecto|
 
+<p>Además, debe desarrollar descripciones para cada lenguaje a trabajar.</p>
+<p>Realiza dos descripciones, una general para las mileston y otra detallada para cada issue.</p>
+
 <h2>DESARROLLADOR</h2>
 <h3>Función</h3>
 <p>La función de estos es realizar y subir las clases asignadas por el Scrum Master anteriormente</p>
