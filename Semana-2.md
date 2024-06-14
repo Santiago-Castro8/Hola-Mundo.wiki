@@ -10,3 +10,9 @@ ROLES
 |Santiago Castro -> Desarrollador en Java|
 
 <p>Esta semana se trabajó durante el plazo de 1 día, todos los integrantes lograron cumplir con sus tareas en el plazo y de forma correcta</p>
+
+<h3>Temario semanal</h3>
+
+<p>Java -> Argumentos variables, Enumeraciones y Manejo de bloques de código</p>
+<p>Python -> Abstract y static</p>
+<p>JavaScript -> Arreglos</p>
