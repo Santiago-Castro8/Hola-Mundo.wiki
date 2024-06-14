@@ -4,9 +4,9 @@
 
 ROLES
 |-------------------------------|
-|Santiago Castro Sebastian Betancurth-> Scrum Master|
-|Gianella Nahuel-> Desarrollador en JavaScript|
+|Santiago Castro Sebastian Betancurth -> Scrum Master|
+|Gianella Nahuel -> Desarrollador en JavaScript|
 |Santiago Castro -> Desarrollador en Python |
-|Angelina Pizzolatto-> Desarrollador en Java|
+|Angelina Pizzolatto -> Desarrollador en Java|
 
 <p>Esta semana se trabajó durante el plazo de 1 día, todos los integrantes lograron cumplir con sus tareas en el plazo y de forma correcta</p>
