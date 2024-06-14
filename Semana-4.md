@@ -10,3 +10,9 @@ ROLES
 |Sebastian Betancurth -> Desarrollador en Java|
 
 <p>Esta semana se trabajó durante el plazo de 2 día, todos los integrantes lograron cumplir con sus tareas en el plazo y de forma correcta</p>
+
+<h3>Temario semanal</h3>
+
+<p>Java -> Sobreescritura, Polimorfismo y instanceof</p>
+<p>Python -> POO</p>
+<p>JavaScript -> Objetos</p>
