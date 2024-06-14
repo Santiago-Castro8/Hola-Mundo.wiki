@@ -5,7 +5,7 @@
 ROLES
 |-------------------------------|
 |Angelina Pizzolatto -> Scrum Master|
-|Sebastian Betanurth -> Desarrollador en JavaScript|
+|Sebastian Betancurth -> Desarrollador en JavaScript|
 |Gianella Nahuel -> Desarrollador en Python |
 |Santiago Castro -> Desarrollador en Java|
 
