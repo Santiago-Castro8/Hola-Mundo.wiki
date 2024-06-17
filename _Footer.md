@@ -1,1 +1,1 @@
-Creado por Santiago Castro (Santiago-Castro8) || DERECHOS RESERVADOS
+<p>El siguiente link permitirá ver el proyecto la semana 1</p>
