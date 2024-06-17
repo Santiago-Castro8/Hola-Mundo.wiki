@@ -16,3 +16,7 @@ ROLES
 <p>Java -> Argumentos variables, Enumeraciones y Manejo de bloques de código</p>
 <p>Python -> Abstract y static</p>
 <p>JavaScript -> Arreglos</p>
+
+<h3>Proyecto</h3>
+<p>El siguiente link permitirá ver el proyecto la semana 1</p>
+<a href="https://github.com/orgs/CodeStrong2023/projects/107" target="_blank">Semana 1</a>
