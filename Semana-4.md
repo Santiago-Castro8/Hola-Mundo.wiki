@@ -16,3 +16,7 @@ ROLES
 <p>Java -> Sobreescritura, Polimorfismo y instanceof</p>
 <p>Python -> POO</p>
 <p>JavaScript -> Objetos</p>
+
+<h3>Proyecto</h3>
+<p>El siguiente link permitirá ver el proyecto la semana 4</p>
+<a href="https://github.com/orgs/CodeStrong2023/projects/124" target="_blank">Semana 4</a>
