@@ -16,3 +16,7 @@ ROLES
 <p>Java -> Diseño de clases y Sobrecarga de Operadores</p>
 <p>Python -> forEach, Autoboxing, Unboxing y Modificadores de acceso</p>
 <p>JavaScript -> Funciones</p>
+
+<h3>Proyecto</h3>
+<p>El siguiente link permitirá ver el proyecto la semana 3</p>
+<a href="https://github.com/orgs/CodeStrong2023/projects/123" target="_blank">Semana 3</a>
