@@ -16,3 +16,7 @@ ROLES
 <p>Java -> Interfaces</p>
 <p>Python -> Manejo de archivos</p>
 <p>JavaScript -> Clases Parte 1</p>
+
+<h3>Proyecto</h3>
+<p>El siguiente link permitirá ver el proyecto la semana 6</p>
+<a href="https://github.com/orgs/CodeStrong2023/projects/140" target="_blank">Semana 6</a>
