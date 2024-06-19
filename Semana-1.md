@@ -1,6 +1,7 @@
 <h1>Week 1</h1>
 <p>En la semana 1 aplicando la Metodología Scrum, los roles de cada integrante fueron:</p>
 <h3>ROLES</h3>
+<img align="right" height="200" width="425" src="https://github.com/Santiago-Castro8/Hola-Mundo/assets/136345439/281d4b3e-4072-4cc1-8898-bac55f8cbeda"></img>
 
 ROLES
 |-------------------------------|
