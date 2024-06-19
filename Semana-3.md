@@ -2,6 +2,8 @@
 <p>En la semana 3 aplicando la Metodología Scrum, los roles de cada integrante fueron:</p>
 <h3>ROLES</h3>
 
+<img align="right" height="200" width="425" src="https://github.com/Santiago-Castro8/Hola-Mundo/assets/136345439/22f523d4-b434-4dc4-9053-0c063556fc18"></img>
+
 ROLES
 |-------------------------------|
 |Santiago Castro Sebastian Betancurth -> Scrum Master|
