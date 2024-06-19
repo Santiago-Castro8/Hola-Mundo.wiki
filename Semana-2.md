@@ -2,6 +2,8 @@
 <p>En la semana 2 aplicando la Metodología Scrum, los roles de cada integrante fueron:</p>
 <h3>ROLES</h3>
 
+"https://github.com/Santiago-Castro8/Hola-Mundo/assets/136345439/37a3fac1-0538-4435-b9ac-81b584c58dce"
+
 ROLES
 |-------------------------------|
 |Angelina Pizzolatto -> Scrum Master|
