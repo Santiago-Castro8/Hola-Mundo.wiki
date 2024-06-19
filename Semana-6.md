@@ -2,6 +2,8 @@
 <p>En la semana 6 aplicando la Metodología Scrum, los roles de cada integrante fueron:</p>
 <h3>ROLES</h3>
 
+<img align="right" height="200" width="425" src="https://github.com/Santiago-Castro8/Hola-Mundo/assets/136345439/893b2bc7-cba7-4e51-a0f1-ecd490b3d81a"></img>
+
 ROLES
 |-------------------------------|
 |Angelina Pizzolatto -> Scrum Master|
