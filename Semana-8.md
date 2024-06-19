@@ -2,6 +2,8 @@
 <p>En la semana 8 aplicando la Metodología Scrum, los roles de cada integrante fueron:</p>
 <h3>ROLES</h3>
 
+<img align="right" height="200" width="425" src="https://github.com/Santiago-Castro8/Hola-Mundo/assets/136345439/4a8f0a0b-27e2-4b6f-a34e-1d01d4728f31"></img>
+
 ROLES
 |-------------------------------|
 |Gianella Nahuel-> Scrum Master|
