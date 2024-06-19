@@ -2,6 +2,8 @@
 <p>En la semana 5 aplicando la Metodología Scrum, los roles de cada integrante fueron:</p>
 <h3>ROLES</h3>
 
+<img align="right" height="200" width="400" src="https://github.com/Santiago-Castro8/Hola-Mundo/assets/136345439/0ab35104-3766-48a3-aeb8-a59a9e6f5efc"></img>
+
 ROLES
 |-------------------------------|
 |Santiago Castro -> Scrum Master|
