@@ -2,6 +2,8 @@
 <p>En la semana 4 aplicando la Metodología Scrum, los roles de cada integrante fueron:</p>
 <h3>ROLES</h3>
 
+<img align="right" height="200" width="425" src="https://github.com/Santiago-Castro8/Hola-Mundo/assets/136345439/57853478-9665-40a0-82aa-d34ca2cc2fae"></img>
+
 ROLES
 |-------------------------------|
 |Gianella Nahuel -> Scrum Master|
