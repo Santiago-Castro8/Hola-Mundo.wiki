@@ -2,7 +2,7 @@
 <p>En la semana 11 aplicando la Metodología Scrum, los roles de cada integrante fueron:</p>
 <h3>ROLES</h3>
 
-<img align="right" height="200" width="400" src="https://github.com/Santiago-Castro8/Hola-Mundo/assets/136345439/4a8f0a0b-27e2-4b6f-a34e-1d01d4728f31"></img>
+<img align="right" height="200" width="400" src="https://github.com/Santiago-Castro8/Hola-Mundo/assets/136345439/0891134c-bb56-486e-8558-2b892f2c6407"></img>
 
 ROLES
 |-------------------------------|
